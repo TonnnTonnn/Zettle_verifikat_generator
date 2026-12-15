@@ -1,0 +1,16 @@
+{
+  "bank_account": "",
+  "fee_account": "",
+  "adjustment_account": "",
+  "sales_accounts": {
+    "25": "",
+    "12": "",
+    "6": "",
+    "0": ""
+  },
+  "vat_accounts": {
+    "25": "",
+    "12": "",
+    "6": ""
+  }
+}
