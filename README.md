@@ -86,3 +86,7 @@ deactivate
 ```
 
 Nästa gång du kör programmet börjar du på steg 3. Om du laddar ned projektet på nytt behöver du börja om från steg 1.
+
+## Automatiska tester
+
+GitHub kör automatiskt projektets tester när någon ändrar koden. Detta kräver ingen åtgärd när du använder programmet.
