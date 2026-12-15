@@ -107,6 +107,20 @@ deactivate
 
 Nästa gång du kör programmet börjar du på steg 3. Om du laddar ned projektet på nytt behöver du börja om från steg 1.
 
-## Automatiska tester
+## Valfritt: kör testerna
 
-GitHub kör automatiskt projektets tester när någon ändrar koden. Detta kräver ingen åtgärd när du använder programmet.
+Tester behövs inte för att använda programmet. De är till för att kontrollera att koden fortfarande fungerar efter ändringar.
+
+Aktivera först den virtuella miljön enligt steg 3 och installera sedan utvecklingspaketen:
+
+```bash
+python -m pip install -r requirements-dev.txt
+```
+
+Kör testerna med:
+
+```bash
+python -m pytest -q
+```
+
+GitHub kör också testerna automatiskt när koden ändras. Detta kräver ingen åtgärd när du använder programmet.
