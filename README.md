@@ -2,17 +2,37 @@
 
 Programmet hittar en Zettle-utbetalning och skapar ett bokföringsunderlag som PDF och ZIP.
 
-## 1. Ladda ned projektet
+## 1. Kopiera repot till datorn
 
-1. Öppna projektet på [GitHub](https://github.com/TonnnTonnn/Zettle_verifikat_generator).
-2. Klicka på den gröna knappen `Code`.
-3. Välj `Download ZIP`.
-4. Öppna den nedladdade ZIP-filen genom att dubbelklicka på den.
-5. Öppna den uppackade projektmappen. Den ska innehålla filen `app.py`.
+Projektet kopieras med Git. Det kallas att klona ett repository.
 
-Öppna sedan Terminal i projektmappen. På Mac kan du till exempel skriva `cd ` i Terminalen och dra projektmappen från Finder till Terminal-fönstret. Tryck sedan på Enter.
+1. Installera Git om det inte redan finns på datorn. På Mac kan du skriva `git --version` i Terminalen. Om Git saknas visas normalt en ruta där du kan installera det.
+2. Öppna Terminal.
+3. Gå till den mapp där projektet ska sparas. Exempel:
 
-Alla kommandon nedan ska köras när Terminalen står i projektmappen.
+```bash
+cd ~/Documents
+```
+
+4. Klona projektet:
+
+```bash
+git clone https://github.com/TonnnTonnn/Zettle_verifikat_generator.git
+```
+
+5. Gå in i projektmappen:
+
+```bash
+cd Zettle_verifikat_generator
+```
+
+Kontrollera att filen `app.py` finns i mappen. Alla kommandon nedan ska köras när Terminalen står i projektmappen.
+
+När du senare vill hämta nya ändringar från GitHub kör du följande i samma projektmapp:
+
+```bash
+git pull
+```
 
 ## Innan du börjar
 
