@@ -164,7 +164,7 @@ zip_bytes = build_package_zip(
     },
 )
 
-out = Path(__file__).resolve().parent / "demo_output"
+out = Path(__file__).resolve().parents[1] / "demo_output"
 out.mkdir(exist_ok=True)
 (out / "demo_bokforingsunderlag.pdf").write_bytes(pdf)
 (out / "demo_bokforingsunderlag.zip").write_bytes(zip_bytes)

@@ -105,7 +105,19 @@ Avsluta därefter den virtuella miljön med:
 deactivate
 ```
 
-Nästa gång du kör programmet börjar du på steg 3. Om du laddar ned projektet på nytt behöver du börja om från steg 1.
+Nästa gång du kör programmet börjar du på steg 3. Om du klonar projektet på nytt behöver du börja om från steg 1.
+
+## Projektstruktur
+
+```text
+app.py                    Startar Streamlit-gränssnittet
+src/zettle_bookkeeping/   Programmets Python-kod
+examples/                 Demo och exempelfiler
+tests/                    Automatiska tester
+pyproject.toml            Projektets installation och metadata
+requirements.txt          Installation för vanlig användning
+requirements-dev.txt      Installation för utveckling och tester
+```
 
 ## Valfritt: kör testerna
 
@@ -124,3 +136,13 @@ python -m pytest -q
 ```
 
 GitHub kör också testerna automatiskt när koden ändras. Detta kräver ingen åtgärd när du använder programmet.
+
+## Valfritt: kör offline-demon
+
+Demon använder inga API-nycklar och hämtar inget från Zettle. Den skapar exempel på PDF och ZIP:
+
+```bash
+python examples/demo_generate.py
+```
+
+Filerna sparas i `demo_output/`.
