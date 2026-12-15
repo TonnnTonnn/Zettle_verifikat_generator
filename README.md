@@ -2,6 +2,18 @@
 
 Programmet hittar en Zettle-utbetalning och skapar ett bokföringsunderlag som PDF och ZIP.
 
+## 1. Ladda ned projektet
+
+1. Öppna projektet på [GitHub](https://github.com/TonnnTonnn/Zettle_verifikat_generator).
+2. Klicka på den gröna knappen `Code`.
+3. Välj `Download ZIP`.
+4. Öppna den nedladdade ZIP-filen genom att dubbelklicka på den.
+5. Öppna den uppackade projektmappen. Den ska innehålla filen `app.py`.
+
+Öppna sedan Terminal i projektmappen. På Mac kan du till exempel skriva `cd ` i Terminalen och dra projektmappen från Finder till Terminal-fönstret. Tryck sedan på Enter.
+
+Alla kommandon nedan ska köras när Terminalen står i projektmappen.
+
 ## Innan du börjar
 
 Du behöver:
@@ -12,7 +24,7 @@ Du behöver:
 
 Kör kommandona nedan från projektmappen, alltså mappen där `app.py` finns.
 
-## 1. Skapa en virtuell miljö – endast första gången
+## 2. Skapa en virtuell miljö – endast första gången
 
 ```bash
 python3 -m venv .venv
@@ -20,7 +32,7 @@ python3 -m venv .venv
 
 Detta behöver du inte göra igen när den virtuella miljön redan finns.
 
-## 2. Aktivera den virtuella miljön
+## 3. Aktivera den virtuella miljön
 
 Gör detta varje gång du öppnar en ny terminal:
 
@@ -30,7 +42,7 @@ source .venv/bin/activate
 
 När miljön är aktiv syns ofta `(.venv)` i början av terminalraden.
 
-## 3. Installera krav och paket
+## 4. Installera krav och paket
 
 Gör detta första gången och igen om `requirements.txt` ändras:
 
@@ -38,7 +50,7 @@ Gör detta första gången och igen om `requirements.txt` ändras:
 python -m pip install -r requirements.txt
 ```
 
-## 4. Starta programmet
+## 5. Starta programmet
 
 ```bash
 streamlit run app.py
@@ -46,7 +58,7 @@ streamlit run app.py
 
 Programmet öppnas normalt automatiskt i webbläsaren. Om det inte gör det, öppna adressen som visas i terminalen.
 
-## 5. Använd programmet
+## 6. Använd programmet
 
 1. Fyll i `Client ID` (API-ID) och `API key` i vänsterspalten.
 2. Fyll i datum och/eller belopp från bankkontot.
@@ -59,7 +71,7 @@ Programmet öppnas normalt automatiskt i webbläsaren. Om det inte gör det, öp
 
 Beloppet kan skrivas till exempel som `14 862,80`. Ange minst datum eller belopp. Datum och belopp tillsammans ger säkrast sökning.
 
-## 6. Avsluta programmet
+## 7. Avsluta programmet
 
 Gå tillbaka till terminalen där programmet körs och tryck:
 
@@ -73,4 +85,4 @@ Avsluta därefter den virtuella miljön med:
 deactivate
 ```
 
-Nästa gång du kör programmet börjar du på steg 2.
+Nästa gång du kör programmet börjar du på steg 3. Om du laddar ned projektet på nytt behöver du börja om från steg 1.
